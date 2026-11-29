@@ -1,0 +1,389 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Montserrat:wght@300;400;500&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #050509;
+    color: #fff;
+    font-family: 'Montserrat', sans-serif;
+    overflow-x: hidden;
+}
+
+/* Background */
+
+.background-glow {
+    position: fixed;
+    width: 350px;
+    height: 350px;
+    background: #a62c6830;
+    filter: blur(120px);
+    border-radius: 50%;
+    top: 25%;
+    left: 50%;
+    transform: translateX(-50%);
+    pointer-events: none;
+    z-index: -1;
+}
+
+/* Branding */
+
+.signature-top {
+    position: absolute;
+    top: 22px;
+    width: 100%;
+    text-align: center;
+    font-size: 9px;
+    letter-spacing: 3px;
+    color: #b9aab4;
+    z-index: 5;
+}
+
+.signature-top span {
+    color: #ff83b0;
+}
+
+/* Opening */
+
+#opening {
+    min-height: 100svh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 25px;
+    background:
+        radial-gradient(
+            ellipse at center,
+            #25101f 0%,
+            #100a13 45%,
+            #050509 100%
+        );
+    transition: opacity 1.5s, transform 1.5s;
+}
+
+.opening-content {
+    width: 100%;
+    max-width: 450px;
+}
+
+.eyebrow {
+    color: #ff83b0;
+    letter-spacing: 5px;
+    font-size: 9px;
+    margin-bottom: 30px;
+}
+
+.opening-content h1 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(55px, 13vw, 85px);
+    line-height: 0.98;
+    font-weight: 400;
+}
+
+.opening-content h1 span {
+    color: #ff83b0;
+    font-style: italic;
+}
+
+.intro-text {
+    color: #b3a8b1;
+    font-size: 12px;
+    line-height: 2;
+    margin: 28px 0 35px;
+}
+
+#enterBtn {
+    background: transparent;
+    color: white;
+    border: 1px solid #ad527c;
+    padding: 17px 24px;
+    font-size: 9px;
+    letter-spacing: 2px;
+    transition: 0.3s;
+}
+
+#enterBtn:active {
+    background: #ad527c;
+}
+
+#enterBtn span {
+    color: #ff83b0;
+    margin-left: 8px;
+}
+
+.creator {
+    margin-top: 45px;
+    color: #ff83b0;
+    font-size: 9px;
+    letter-spacing: 2px;
+}
+
+/* Main experience */
+
+#experience {
+    display: none;
+    opacity: 0;
+    padding: 100px 15px 30px;
+    text-align: center;
+    transition: opacity 2s;
+}
+
+.heading {
+    margin-bottom: 35px;
+}
+
+.section-label {
+    color: #c18ca6;
+    font-size: 8px;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+}
+
+.heading h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(42px, 10vw, 65px);
+    font-weight: 400;
+}
+
+.heading h2 span {
+    color: #ff83b0;
+    font-style: italic;
+}
+
+.heading-description {
+    color: #958894;
+    font-size: 11px;
+    margin-top: 12px;
+}
+
+/* Portrait */
+
+.portrait-frame {
+    position: relative;
+    width: 100%;
+    max-width: 650px;
+    height: min(65vh, 600px);
+    min-height: 350px;
+    margin: auto;
+    overflow: hidden;
+    background: #09070c;
+    border: 1px solid #47263b;
+    box-shadow:
+        0 0 30px #ff4f9120,
+        0 0 80px #ff4f910b;
+}
+
+#portrait {
+    display: block;
+    width: 100%;
+    height: 100%;
+    touch-action: none;
+}
+
+/* Scanning beam */
+
+.scan-line {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 2px;
+    background: #ffc2dd;
+    box-shadow:
+        0 0 10px #ff83b0,
+        0 0 25px #ff4f91,
+        0 0 45px #ff4f91;
+    animation: scan 4s linear infinite;
+    pointer-events: none;
+}
+
+@keyframes scan {
+    from { top: 0; }
+    to { top: 100%; }
+}
+
+.portrait-caption {
+    position: absolute;
+    bottom: 15px;
+    right: 15px;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 17px;
+    color: #ffffffa0;
+    letter-spacing: 4px;
+    pointer-events: none;
+}
+
+/* Instructions */
+
+.touch-text {
+    color: #e19bb9;
+    font-size: 8px;
+    letter-spacing: 2px;
+    margin: 25px 0 100px;
+}
+
+/* Final section */
+
+.final-name {
+    padding: 35px 5px 100px;
+}
+
+.separator {
+    width: 55px;
+    height: 1px;
+    background: #ff83b0;
+    margin: 0 auto 40px;
+    box-shadow: 0 0 12px #ff83b0;
+}
+
+.final-label {
+    color: #9d8997;
+    font-size: 8px;
+    letter-spacing: 2px;
+    line-height: 2;
+}
+
+.final-name h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 400;
+    font-size: clamp(27px, 7vw, 48px);
+    letter-spacing: 3px;
+    margin-top: 25px;
+    color: #ffbad5;
+    text-shadow: 0 0 25px #ff4f9155;
+}
+
+.heart {
+    font-size: 25px;
+    color: #ff83b0;
+    margin-top: 30px;
+    animation: pulse 1.5s infinite;
+}
+
+@keyframes pulse {
+    50% {
+        transform: scale(1.25);
+    }
+}
+
+.final-message {
+    color: #a69aa4;
+    font-size: 11px;
+    margin-top: 20px;
+}
+
+/* Footer */
+
+footer {
+    padding: 35px 10px;
+    border-top: 1px solid #30202c;
+}
+
+footer p {
+    font-size: 8px;
+    color: #817580;
+    letter-spacing: 3px;
+}
+
+footer h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 400;
+    font-size: 20px;
+    color: #ff83b0;
+    margin: 20px 0;
+}
+
+.footer-small {
+    font-size: 7px;
+}
+
+/* Photo selection screen */
+
+#photoSetup {
+    display: none;
+    position: fixed;
+    inset: 0;
+    z-index: 20;
+    background: #050509ed;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.setup-card {
+    width: 100%;
+    max-width: 360px;
+    text-align: center;
+    background: #151019;
+    padding: 38px 22px;
+    border: 1px solid #63334b;
+    box-shadow: 0 0 50px #ff4f9115;
+}
+
+.setup-icon {
+    color: #ff83b0;
+    font-size: 25px;
+    margin-bottom: 20px;
+}
+
+.setup-label {
+    color: #ff83b0 !important;
+    font-size: 8px !important;
+    letter-spacing: 3px;
+}
+
+.setup-card h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 38px;
+    font-weight: 400;
+    margin: 15px 0;
+}
+
+.setup-card p {
+    color: #a99ba7;
+    font-size: 11px;
+    line-height: 1.9;
+    margin-bottom: 25px;
+}
+
+.setup-card label {
+    display: inline-block;
+    padding: 16px 22px;
+    border: 1px solid #ff83b0;
+    color: white;
+    font-size: 9px;
+    letter-spacing: 2px;
+}
+
+#photoInput {
+    display: none;
+}
+
+.setup-card .setup-note {
+    font-size: 9px;
+    margin-top: 22px;
+    margin-bottom: 0;
+}
+
+/* Small screens */
+
+@media (max-width: 380px) {
+    .section-label {
+        font-size: 7px;
+        letter-spacing: 2px;
+    }
+
+    .portrait-frame {
+        min-height: 300px;
+    }
+      }
+  
